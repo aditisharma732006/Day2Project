@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Management - Home</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f8; display: flex; justify-content: center; padding-top: 60px; }
+        .box { background: #fff; padding: 30px 40px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 300px; }
+        h1 { color: #2c3e50; font-size: 22px; margin-bottom: 20px; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 12px; }
+        a { display: block; padding: 10px 14px; background: #3498db; color: #fff; text-decoration: none; border-radius: 4px; }
+        a:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Employee Management System</h1>
+        <ul>
+            <li><a th:href="@{/view/create}">1. Create Employee</a></li>
+            <li><a th:href="@{/view/display}">2. Display Employees</a></li>
+            <li><a th:href="@{/view/raise-salary}">3. Raise Salary</a></li>
+            <li><a th:href="@{/view/exit}">4. Exit</a></li>
+        </ul>
+    </div>
+</body>
+</html>
